@@ -8,3 +8,6 @@
 |Raghda Elkei|40251216|Backend developer|
 |Khujista Faqiri|40249541|Frontend developer|
 |Yasmeen Adi|40223656|Frontend developer|
+
+## Contribution Log  
+Available at the following link: https://docs.google.com/spreadsheets/d/1DEIB3gh9N-w-D3SjGw0r5c0fTkKWD5Qyv6Fhg3z5HbQ/edit?usp=sharing
